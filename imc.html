@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cálculo de IMC - Vue 3</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+  <div id="app">
+    <h1>Cálculo de IMC</h1>
+
+    <label>Peso (kg):
+      <input type="number" v-model="peso" step="0.1" />
+    </label>
+
+    <label>Altura (m):
+      <input type="number" v-model="altura" step="0.01" />
+    </label>
+
+    <div class="resultado">
+      <p>Peso digitado: {{ peso }} kg</p>
+      <p>Altura digitada: {{ altura }} m</p>
+      <p>IMC: {{ imc }}</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
